@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+*.sqlite
+*.db
+.venv/
+audio/
+demo.sqlite
+
+demo_credentials.txt

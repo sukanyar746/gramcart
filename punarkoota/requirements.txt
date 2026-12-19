@@ -1,0 +1,6 @@
+# Core pipeline and tests use only the Python standard library (Python 3.10+).
+# Add these when you wire up the channel and speech to text:
+# fastapi
+# uvicorn
+# faster-whisper
+# requests

@@ -1,0 +1,460 @@
+{
+ "_note": "Prices are PLACEHOLDERS for the prototype. Replace local_price and wholesale_ref with real shop and wholesale prices before presenting any savings numbers.",
+ "items": {
+  "rice": {
+   "name": {
+    "en": "rice",
+    "kn": "ಅಕ್ಕಿ",
+    "te": "బియ్యం"
+   },
+   "unit": "kg",
+   "local_price": 58,
+   "wholesale_ref": 50,
+   "aliases": [
+    "rice",
+    "akki",
+    "biyyam",
+    "biyam",
+    "chawal",
+    "arisi",
+    "ಅಕ್ಕಿ",
+    "బియ్యం",
+    "चावल"
+   ]
+  },
+  "toor_dal": {
+   "name": {
+    "en": "toor dal",
+    "kn": "ತೊಗರಿ ಬೇಳೆ",
+    "te": "కందిపప్పు"
+   },
+   "unit": "kg",
+   "local_price": 165,
+   "wholesale_ref": 148,
+   "aliases": [
+    "toor dal",
+    "tur dal",
+    "thogari bele",
+    "togari bele",
+    "kandi pappu",
+    "dal",
+    "pappu",
+    "bele",
+    "ತೊಗರಿ ಬೇಳೆ",
+    "కందిపప్పు",
+    "ಬೇಳೆ",
+    "दाल",
+    "अरहर दाल",
+    "तुअर दाल",
+    "కంది పప్పు",
+    "పప్పు"
+   ]
+  },
+  "sugar": {
+   "name": {
+    "en": "sugar",
+    "kn": "ಸಕ್ಕರೆ",
+    "te": "పంచదార"
+   },
+   "unit": "kg",
+   "local_price": 46,
+   "wholesale_ref": 41,
+   "aliases": [
+    "sugar",
+    "sakkare",
+    "sakkarai",
+    "panchadara",
+    "cheeni",
+    "chini",
+    "ಸಕ್ಕರೆ",
+    "పంచదార",
+    "चीनी",
+    "शक्कर",
+    "చక్కెర"
+   ]
+  },
+  "cooking_oil": {
+   "name": {
+    "en": "cooking oil",
+    "kn": "ಅಡುಗೆ ಎಣ್ಣೆ",
+    "te": "వంట నూనె"
+   },
+   "unit": "litre",
+   "local_price": 165,
+   "wholesale_ref": 148,
+   "aliases": [
+    "oil",
+    "cooking oil",
+    "sunflower oil",
+    "adige enne",
+    "vanta noone",
+    "tel",
+    "enne",
+    "noone",
+    "ಅಡುಗೆ ಎಣ್ಣೆ",
+    "ಎಣ್ಣೆ",
+    "వంట నూనె",
+    "నూనె",
+    "तेल",
+    "खाने का तेल"
+   ]
+  },
+  "coconut_oil": {
+   "name": {
+    "en": "coconut oil",
+    "kn": "ಕೊಬ್ಬರಿ ಎಣ್ಣೆ",
+    "te": "కొబ్బరి నూనె"
+   },
+   "unit": "litre",
+   "local_price": 260,
+   "wholesale_ref": 235,
+   "aliases": [
+    "coconut oil",
+    "kobbari enne",
+    "kobbari noone",
+    "ಕೊಬ್ಬರಿ ಎಣ್ಣೆ",
+    "కొబ్బరి నూనె",
+    "नारियल तेल"
+   ]
+  },
+  "salt": {
+   "name": {
+    "en": "salt",
+    "kn": "ಉಪ್ಪು",
+    "te": "ఉప్పు"
+   },
+   "unit": "kg",
+   "local_price": 22,
+   "wholesale_ref": 18,
+   "aliases": [
+    "salt",
+    "uppu",
+    "namak",
+    "ಉಪ್ಪು",
+    "ఉప్పు",
+    "नमक"
+   ]
+  },
+  "ragi": {
+   "name": {
+    "en": "ragi",
+    "kn": "ರಾಗಿ",
+    "te": "రాగులు"
+   },
+   "unit": "kg",
+   "local_price": 48,
+   "wholesale_ref": 41,
+   "aliases": [
+    "ragi",
+    "raagi",
+    "ragulu",
+    "ರಾಗಿ",
+    "రాగులు",
+    "रागी",
+    "ragi flour",
+    "ragi hittu",
+    "ರಾಗಿ ಹಿಟ್ಟು",
+    "రాగి పిండి"
+   ]
+  },
+  "wheat_flour": {
+   "name": {
+    "en": "wheat flour",
+    "kn": "ಗೋಧಿ ಹಿಟ್ಟು",
+    "te": "గోధుమ పిండి"
+   },
+   "unit": "kg",
+   "local_price": 42,
+   "wholesale_ref": 36,
+   "aliases": [
+    "wheat flour",
+    "atta",
+    "aata",
+    "godhi hittu",
+    "godhuma pindi",
+    "ಗೋಧಿ ಹಿಟ್ಟು",
+    "గోధుమ పిండి",
+    "आटा",
+    "गेहूं का आटा",
+    "ata"
+   ]
+  },
+  "tea": {
+   "name": {
+    "en": "tea powder",
+    "kn": "ಚಹಾ ಪುಡಿ",
+    "te": "టీ పొడి"
+   },
+   "unit": "kg",
+   "local_price": 480,
+   "wholesale_ref": 430,
+   "aliases": [
+    "tea",
+    "tea powder",
+    "chai",
+    "chaha",
+    "chaha pudi",
+    "tea podi",
+    "ಚಹಾ ಪುಡಿ",
+    "టీ పొడి",
+    "चाय",
+    "चाय पत्ती",
+    "ಚಹಾ",
+    "ಟೀ",
+    "టీ"
+   ]
+  },
+  "onion": {
+   "name": {
+    "en": "onion",
+    "kn": "ಈರುಳ್ಳಿ",
+    "te": "ఉల్లిపాయ"
+   },
+   "unit": "kg",
+   "local_price": 38,
+   "wholesale_ref": 32,
+   "aliases": [
+    "onion",
+    "onions",
+    "eerulli",
+    "ullipaya",
+    "pyaz",
+    "ಈರುಳ್ಳಿ",
+    "ఉల్లిపాయ",
+    "प्याज",
+    "ఉల్లిగడ్డ",
+    "ఉల్లిపాయలు"
+   ]
+  },
+  "jaggery": {
+   "name": {
+    "en": "jaggery",
+    "kn": "ಬೆಲ್ಲ",
+    "te": "బెల్లం"
+   },
+   "unit": "kg",
+   "local_price": 60,
+   "wholesale_ref": 52,
+   "aliases": [
+    "jaggery",
+    "bella",
+    "bellam",
+    "gud",
+    "ಬೆಲ್ಲ",
+    "బెల్లం",
+    "गुड़",
+    "गुड"
+   ]
+  }
+ },
+ "units": {
+  "kg": [
+   "kg",
+   "kgs",
+   "kilo",
+   "kilos",
+   "kilogram",
+   "kilograms",
+   "keji",
+   "kejiy",
+   "ಕೆಜಿ",
+   "ಕೇಜಿ",
+   "ಕಿಲೋ",
+   "కిలో",
+   "కిలోలు",
+   "కిలోల",
+   "కేజీ",
+   "किलो",
+   "किलोग्राम",
+   "ಕೆ.ಜಿ",
+   "కేజి",
+   "கிலோ",
+   "கிலோகிராம்",
+   "கேஜி",
+   "கே.ஜி",
+   "கிலோவு"
+  ],
+  "g": [
+   "g",
+   "gm",
+   "gram",
+   "grams",
+   "ಗ್ರಾಂ",
+   "గ్రాములు",
+   "ग्राम",
+   "கிராம்"
+  ],
+  "litre": [
+   "l",
+   "ltr",
+   "litre",
+   "litres",
+   "liter",
+   "liters",
+   "leetar",
+   "litru",
+   "ಲೀಟರ್",
+   "లీటర్",
+   "లీటర్లు",
+   "లీటర్ల",
+   "लीटर",
+   "लिटर",
+   "லிட்டர்",
+   "லிட்டரு"
+  ],
+  "packet": [
+   "packet",
+   "packets",
+   "pkt",
+   "ಪ್ಯಾಕೆಟ್",
+   "ప్యాకెట్",
+   "पैकेट",
+   "பாக்கெட்"
+  ]
+ },
+ "number_words": {
+  "1": [
+   "one",
+   "ek",
+   "ondu",
+   "onde",
+   "okati",
+   "ಒಂದು",
+   "ఒకటి",
+   "एक",
+   "ఒక",
+   "ஒன்று",
+   "ஒரு",
+   "ondru",
+   "oru"
+  ],
+  "2": [
+   "two",
+   "do",
+   "eradu",
+   "rendu",
+   "ಎರಡು",
+   "రెండు",
+   "दो",
+   "இரண்டு",
+   "ரெண்டு",
+   "irandu"
+  ],
+  "3": [
+   "three",
+   "teen",
+   "mooru",
+   "moodu",
+   "ಮೂರು",
+   "మూడు",
+   "तीन",
+   "மூன்று",
+   "moondru",
+   "mundru"
+  ],
+  "4": [
+   "four",
+   "char",
+   "naalku",
+   "naalugu",
+   "ನಾಲ್ಕು",
+   "నాలుగు",
+   "चार",
+   "நான்கு",
+   "naangu",
+   "nangu"
+  ],
+  "5": [
+   "five",
+   "paanch",
+   "panch",
+   "aidu",
+   "ಐದು",
+   "ఐదు",
+   "पांच",
+   "पाँच",
+   "ஐந்து",
+   "ainthu",
+   "anju"
+  ],
+  "6": [
+   "six",
+   "chhe",
+   "aaru",
+   "ಆರು",
+   "ఆరు",
+   "छह",
+   "छे",
+   "ஆறு"
+  ],
+  "7": [
+   "seven",
+   "saat",
+   "elu",
+   "edu",
+   "ಏಳು",
+   "ఏడు",
+   "सात",
+   "ஏழு",
+   "ezhu"
+  ],
+  "8": [
+   "eight",
+   "aath",
+   "entu",
+   "enimidi",
+   "ಎಂಟು",
+   "ఎనిమిది",
+   "आठ",
+   "எட்டு",
+   "ettu"
+  ],
+  "9": [
+   "nine",
+   "nau",
+   "ombattu",
+   "tommidi",
+   "ಒಂಬತ್ತು",
+   "తొమ్మిది",
+   "नौ",
+   "ஒன்பது",
+   "onbathu"
+  ],
+  "10": [
+   "ten",
+   "das",
+   "hattu",
+   "padi",
+   "ಹತ್ತು",
+   "పది",
+   "दस",
+   "பத்து",
+   "pathu"
+  ],
+  "0.5": [
+   "half",
+   "aadha",
+   "adha",
+   "ardha",
+   "ardh",
+   "आधा",
+   "आधी",
+   "అర",
+   "అరధ",
+   "ಅರ್ಧ",
+   "ಅರ",
+   "அரை",
+   "arai"
+  ],
+  "1.5": [
+   "dedh",
+   "deedh",
+   "डेढ़",
+   "ಒಂದೂವರೆ",
+   "ఒకటిన్నర",
+   "ஒன்றரை",
+   "ஒண்ணரை",
+   "ondrarai"
+  ]
+ }
+}

@@ -1,0 +1,9 @@
+{
+  "_note": "MOCK distributors for the prototype. Prices are derived from wholesale_ref in catalog.json times price_multiplier. Replace with real quotes later.",
+  "distributors": [
+    {"id": "d1", "name": "Sri Lakshmi Traders (mock)", "price_multiplier": 0.98, "delivery_fee": 60},
+    {"id": "d2", "name": "Venkateshwara Wholesale (mock)", "price_multiplier": 1.00, "delivery_fee": 0},
+    {"id": "d3", "name": "Mysuru Mart (mock)", "price_multiplier": 1.04, "delivery_fee": 40},
+    {"id": "d4", "name": "Overpriced Stores (mock, for the sanity check)", "price_multiplier": 1.18, "delivery_fee": 0}
+  ]
+}

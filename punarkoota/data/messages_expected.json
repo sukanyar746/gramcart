@@ -1,0 +1,23 @@
+[
+  {"text": "5 kg rice and 2 litres oil", "intent": "order"},
+  {"text": "Mujhe do kilo cheeni aur ek litre tel chahiye", "intent": "order"},
+  {"text": "Nanage aidu kg akki mattu eradu litre adige enne beku", "intent": "order"},
+  {"text": "Naaku aidu kilo biyyam, moodu litres noone kavali", "intent": "order"},
+  {"text": "ನನಗೆ ಐದು ಕೇಜಿ ಅಕ್ಕಿ ಮತ್ತು ಎರಡು ಲೀಟರ್ ಅಡುಗೆ ಎಣ್ಣೆ ಬೇಕು", "intent": "order"},
+  {"text": "నాకు ఐదు కిలోల బియ్యం, మూడు లీటర్ల నూనె కావాలి", "intent": "order"},
+  {"text": "Hi, 2 kg sugar please", "intent": "order"},
+  {"text": "Hi", "intent": "greeting"},
+  {"text": "Namaskara", "intent": "greeting"},
+  {"text": "What are you doing?", "intent": "chitchat"},
+  {"text": "Who are you?", "intent": "chitchat"},
+  {"text": "Tell me a joke", "intent": "chitchat"},
+  {"text": "Remove the oil", "intent": "remove_items"},
+  {"text": "Cancel my order", "intent": "cancel_order"},
+  {"text": "Where is my order?", "intent": "order_status"},
+  {"text": "How much will I save?", "intent": "price_question"},
+  {"text": "I need a TV", "intent": "unsupported_item"},
+  {"text": "I want 2 kg mangoes", "intent": "unsupported_item"},
+  {"text": "My order did not come, I need help", "intent": "help"},
+  {"text": "", "intent": "unclear"},
+  {"text": "hmm ... ???", "intent": "unclear"}
+]

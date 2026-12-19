@@ -1,0 +1,7 @@
+# Voice ordering on a laptop: pip install -r requirements-voice.txt
+sounddevice
+numpy
+requests
+# Offline backup speech to text (optional, needs a one-time model download). av 19 breaks faster-whisper.
+faster-whisper
+av<17
